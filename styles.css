@@ -279,3 +279,17 @@ ul { list-style: none; margin: 0; padding: 0; }
   .hero-badge { left: -40px; width: 132px; height: 132px; }
   .btn-sm { min-height: 44px; }
 }
+
+/* ---------- Small phones (under 400px) ---------- */
+@media (max-width: 399px) {
+  .wrap { padding: 0 16px; }
+  .header-inner { gap: 6px; }
+  .brand { gap: 8px; }
+  .brand-ring { width: 28px; height: 28px; }
+  .brand-name { font-size: 1rem; letter-spacing: .2em; }
+  .brand-sub { font-size: .52rem; letter-spacing: .1em; }
+  .btn-sm { padding: 8px 10px; }
+}
+@media (max-width: 339px) {
+  .brand-sub { display: none; }
+}
